@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.90.21",
-    "axios": "^1.13.6",
+    "axios": "^1.23.0",
     "expo-document-picker": "^55.0.8",
     "expo-secure-store": "^55.0.8",
     "react-native-render-html": "^6.3.4"
